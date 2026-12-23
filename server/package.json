@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "node --watch src/app/index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
